@@ -2,7 +2,11 @@
 
 Hyplate Codebook Registry is the planned authoritative record of Hyplate's labels, metrics and scoring rules. Git history will let a reviewer trace a definition back to a specific change and reproduce which rules applied to an earlier score. Consumers will be able to use a versioned snapshot locally without a running database service.
 
-**Current status** — Private, README only. No definitions, scores, scripts, datasets or releases are available here yet.
+## Current snapshot
+
+The private [schema directory](schema/) preserves the initial design transferred from Hyplate Codebook. See the [taxonomy diagram and mapping rules](schema/taxonomy.md), [PostgreSQL schema](schema/codebook.sql), [SQLModel definitions](schema/models.py), [Python requirements](schema/requirements.txt) and [taxonomy and relationship scores](schema/codebook-taxonomy-scores.csv).
+
+These files are design references pending review. The CSV describes label–metric relationships. It contains no article-level scores. The transfer did not create a database, run the models or publish a registry release.
 
 ## What belongs here
 
