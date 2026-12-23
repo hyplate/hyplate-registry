@@ -1,0 +1,30 @@
+[project]
+name = "hyplate-registry"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ruth Ikwu", email = "ruth.ikwu@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chompjs>=1.4.1",
+    "click>=8.5.1",
+    "daft>=0.7.26",
+    "huggingface-hub>=2.7.0",
+    "polars>=2.2.0",
+    "polyfactory>=3.5.0",
+    "pyalex>=0.21",
+    "pydantic>=2.14.4",
+    "ruff>=0.17.7",
+    "spacy>=3.8.21",
+    "sqlmodel>=0.0.50",
+    "unsloth>=2026.12.9",
+]
+
+[project.scripts]
+hyplate-registry = "hyplate_registry:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
